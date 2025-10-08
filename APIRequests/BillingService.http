@@ -1,0 +1,7 @@
+GRPC localhost:9090/BillingService/createBillingAccount
+
+{
+  "id": "12333",
+  "name" : "John Doe",
+  "email" : "john.doe@example.com"
+}

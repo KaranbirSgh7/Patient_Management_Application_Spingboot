@@ -1,0 +1,11 @@
+POST http://localhost:3328/patients
+Content-Type: application/json
+
+{
+  "id": "2922e3567-e829b-12d32-a4561-42661114174182",
+  "name": "priti zZinta",
+  "email": "priti.zZinta@punjabkings.com",
+  "address": "Punjab, India",
+  "birthDate": "1993-10-01",
+  "registeredDate": "1993-10-01"
+}

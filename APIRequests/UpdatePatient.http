@@ -1,0 +1,9 @@
+PUT http://localhost:3328/patients/123e4567-e89b-12d3-a456-426614174001
+Content-Type: application/json
+
+{
+  "name": "Ian Bell",
+  "email": "sharu2h.Kh2an@bqollywood.com",
+  "address": "786 robert",
+  "birthDate": "1975-10-01"
+}
