@@ -112,9 +112,9 @@
     "Spring Boot.BillingServiceApplication.executor": "Run",
     "Spring Boot.PatientServiceApplication.executor": "Run",
     "Spring Boot.auth service.executor": "Run",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
     "last_directory_selection": "/Users/karan/Desktop/patient-management/patient-service/src/main/java/com/pm",
-    "last_opened_file_path": "/Users/karan/Desktop/patient-management/infrastructure/src/main/java/com.pm",
+    "last_opened_file_path": "/Users/karan/Desktop/patient-management",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -338,7 +338,7 @@
       </deployment>
       <method v="2" />
     </configuration>
-    <configuration name="analytics-service" type="docker-deploy" factoryName="dockerfile" server-name="Docker">
+    <configuration name="analytics-service/Dockerfile: Compose Deployment" type="docker-deploy" factoryName="dockerfile" server-name="Docker">
       <deployment type="dockerfile">
         <settings>
           <option name="imageTag" value="analytics-service:latest" />
@@ -365,7 +365,7 @@
       </deployment>
       <method v="2" />
     </configuration>
-    <configuration name="api-gateway" type="docker-deploy" factoryName="dockerfile" server-name="Docker">
+    <configuration name="api-gateway/Dockerfile: Compose Deployment" type="docker-deploy" factoryName="dockerfile" server-name="Docker">
       <deployment type="dockerfile">
         <settings>
           <option name="imageTag" value="api-gateway:latest" />
@@ -434,7 +434,7 @@
       </deployment>
       <method v="2" />
     </configuration>
-    <configuration name="authenticate-service" type="docker-deploy" factoryName="dockerfile" server-name="Docker">
+    <configuration name="authenticate-service/Dockerfile: Compose Deployment" type="docker-deploy" factoryName="dockerfile" server-name="Docker">
       <deployment type="dockerfile">
         <settings>
           <option name="imageTag" value="authenticate-service:latest" />
@@ -481,7 +481,7 @@
       </deployment>
       <method v="2" />
     </configuration>
-    <configuration name="billing-service" type="docker-deploy" factoryName="dockerfile" server-name="Docker">
+    <configuration name="billing-service/Dockerfile: Compose Deployment" type="docker-deploy" factoryName="dockerfile" server-name="Docker">
       <deployment type="dockerfile">
         <settings>
           <option name="imageTag" value="billi-service:latest" />
@@ -558,7 +558,7 @@
       </deployment>
       <method v="2" />
     </configuration>
-    <configuration name="patient-service" type="docker-deploy" factoryName="dockerfile" server-name="Docker">
+    <configuration name="patient-service/Dockerfile: Compose Deployment" type="docker-deploy" factoryName="dockerfile" server-name="Docker">
       <deployment type="dockerfile">
         <settings>
           <option name="imageTag" value="patient-service:latest" />
@@ -608,12 +608,12 @@
     <list>
       <item itemvalue="Application.LocalStack" />
       <item itemvalue="Application.Main" />
-      <item itemvalue="Docker.patient-service" />
-      <item itemvalue="Docker.authenticate-service" />
-      <item itemvalue="Docker.api-gateway" />
-      <item itemvalue="Docker.analytics-service" />
+      <item itemvalue="Docker.patient-service/Dockerfile: Compose Deployment" />
+      <item itemvalue="Docker.authenticate-service/Dockerfile: Compose Deployment" />
+      <item itemvalue="Docker.api-gateway/Dockerfile: Compose Deployment" />
+      <item itemvalue="Docker.analytics-service/Dockerfile: Compose Deployment" />
       <item itemvalue="Docker.kafka" />
-      <item itemvalue="Docker.billing-service" />
+      <item itemvalue="Docker.billing-service/Dockerfile: Compose Deployment" />
       <item itemvalue="Docker.Patient-service-db" />
       <item itemvalue="Docker.auth-service-db" />
       <item itemvalue="HTTP Request.All in local" />
@@ -687,7 +687,7 @@
       <workItem from="1759881093421" duration="1924000" />
       <workItem from="1759883042497" duration="1545000" />
       <workItem from="1759884623369" duration="4533000" />
-      <workItem from="1759889200254" duration="22367000" />
+      <workItem from="1759889200254" duration="24253000" />
     </task>
     <servers />
   </component>

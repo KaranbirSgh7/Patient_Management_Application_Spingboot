@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <bytecodeTargetLevel>
+      <module name="analytics-service" target="17" />
+      <module name="api-gateway" target="17" />
+      <module name="authenticate-service" target="17" />
+      <module name="billing-service" target="1.5" />
+      <module name="infrastructure" target="21" />
+      <module name="patient-service" target="19" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
