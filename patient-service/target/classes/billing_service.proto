@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "billing";
+
+// The greeter service definition.
+service BillingService {
+  // Sends a greeting
+  rpc createBillingAccount(BillingRequest) returns (BillingResponce) {}
+}
+
+// The request message containing the user's name.
+message BillingRequest {
+  string id = 1;
+  string name = 2;
+  string email = 3;
+}
+
+// The response message containing the greetings
+message BillingResponce {
+  string accountId = 1;
+  string status = 2;
+}

@@ -1,0 +1,6 @@
+{
+  "timestamp": "2025-10-05T19:06:22.880+00:00",
+  "status": 500,
+  "error": "Internal Server Error",
+  "path": "/patients"
+}

@@ -1,0 +1,7 @@
+{
+  "timestamp": "2025-10-08T20:05:13.504+00:00",
+  "path": "/auth/login",
+  "status": 500,
+  "error": "Internal Server Error",
+  "requestId": "c3abb5f0-2"
+}

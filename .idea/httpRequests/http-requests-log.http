@@ -1,0 +1,573 @@
+POST http://lb-f94a3b36.elb.localhost.localstack.cloud:4004/auth/login
+Content-Type: application/json
+Content-Length: 63
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+<> 2025-10-08T162610.500.json
+
+###
+
+POST http://lb-f94a3b36.elb.localhost.localstack.cloud:4004/auth/login
+Content-Type: application/json
+Content-Length: 63
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+<> 2025-10-08T161955.500.json
+
+###
+
+POST http://lb-f94a3b36.elb.localhost.localstack.cloud:4004/auth/login
+Content-Type: application/json
+Content-Length: 63
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+<> 2025-10-08T160755.500.json
+
+###
+
+POST http://lb-f94a3b36.elb.localhost.localstack.cloud:4004/auth/login
+Content-Type: application/json
+Content-Length: 63
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+<> 2025-10-08T160530.500.json
+
+###
+
+POST http://localhost:4004/auth/login
+Content-Type: application/json
+Content-Length: 63
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=C97F1F6D771150022F5D9D1A0204D93D
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+<> 2025-10-08T160514.500.json
+
+###
+
+POST http://localhost:4004/auth/login
+Content-Type: application/json
+Content-Length: 63
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=C97F1F6D771150022F5D9D1A0204D93D
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+<> 2025-10-05T164119.200.json
+
+###
+
+GET http://localhost:4004/api/patients
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0dXNlckB0ZXN0LmNvbSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc1OTY5NjQ2NiwiZXhwIjoxNzU5NzMyNDY2fQ.AKZdGkKPw78NDjsHsOLQUdc679B9Ssr6fUwR-qkI1Sk
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=C97F1F6D771150022F5D9D1A0204D93D
+
+<> 2025-10-05T164112.200.json
+
+###
+
+GET http://localhost:4004/auth/validate
+Authorization: BEARER eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0dXNlckB0ZXN0LmNvbSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc1OTY5NjQ2NiwiZXhwIjoxNzU5NzMyNDY2fQ.AKZdGkKPw78NDjsHsOLQUdc679B9Ssr6fUwR-qkI1Sk
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=C97F1F6D771150022F5D9D1A0204D93D
+
+###
+
+GET http://localhost:4004/api-docs/auth/fpoo
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=C97F1F6D771150022F5D9D1A0204D93D
+
+<> 2025-10-05T163923.500.json
+
+###
+
+GET http://localhost:4004/api-docs/auth
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=C97F1F6D771150022F5D9D1A0204D93D
+
+<> 2025-10-05T163818.500.json
+
+###
+
+GET http://localhost:4786/v3/api-docs
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=C97F1F6D771150022F5D9D1A0204D93D
+
+<> 2025-10-05T163732.200.json
+
+###
+
+GET http://localhost:4004/api-docs/auth
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=C97F1F6D771150022F5D9D1A0204D93D
+
+<> 2025-10-05T163656.500.json
+
+###
+
+GET http://localhost:4004/api-docs/auth
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=C97F1F6D771150022F5D9D1A0204D93D
+
+<> 2025-10-05T163655.500.json
+
+###
+
+GET http://localhost:4786/v3/api-docs
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=C97F1F6D771150022F5D9D1A0204D93D
+
+<> 2025-10-05T163600.200.json
+
+###
+
+POST http://localhost:4786/login
+Content-Type: application/json
+Content-Length: 63
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=C97F1F6D771150022F5D9D1A0204D93D
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+<> 2025-10-05T163430.200.json
+
+###
+
+GET http://localhost:4786/api-docs/auth
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+###
+
+GET http://localhost:4004/api-docs/auth
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T163258.500.json
+
+###
+
+GET http://localhost:4004/api-docs/auth
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T162659.500.json
+
+###
+
+POST http://localhost:4004/auth/login
+Content-Type: application/json
+Content-Length: 63
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+<> 2025-10-05T162621.200.json
+
+###
+
+GET http://localhost:4004/api-docs/auth
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T160342.500.json
+
+###
+
+GET http://localhost:4004/api-docs/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T160323.200.json
+
+###
+
+GET http://localhost:4004/auth/validate
+Authorization: BEARER eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0dXNlckB0ZXN0LmNvbSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc1OTY5MzAzMiwiZXhwIjoxNzU5NzI5MDMyfQ.sXJF4kFdgaYJbybAA7hxDzPHrZdjeL8g0qQquszqgp4
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+###
+
+GET http://localhost:4004/api-docs/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T155316.200.json
+
+###
+
+GET http://localhost:4004/api-docs/auth
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T155013.500.json
+
+###
+
+GET http://localhost:4004/api-docs/auth
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T154256.500.json
+
+###
+
+GET http://localhost:4004/api-docs/auth
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T154036.500.json
+
+###
+
+GET http://localhost:4004/api-docs/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T154013.200.json
+
+###
+
+GET http://localhost:4004/api-docs/auth
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T153933.500.json
+
+###
+
+GET http://localhost:4004/api/patients
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0dXNlckB0ZXN0LmNvbSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc1OTY5MzAzMiwiZXhwIjoxNzU5NzI5MDMyfQ.sXJF4kFdgaYJbybAA7hxDzPHrZdjeL8g0qQquszqgp4
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T153808.200.json
+
+###
+
+GET http://localhost:4004/auth/validate
+Authorization: BEARER eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0dXNlckB0ZXN0LmNvbSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc1OTY5MzAzMiwiZXhwIjoxNzU5NzI5MDMyfQ.sXJF4kFdgaYJbybAA7hxDzPHrZdjeL8g0qQquszqgp4
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+###
+
+POST http://localhost:4004/auth/login
+Content-Type: application/json
+Content-Length: 63
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+<> 2025-10-05T153714.200.json
+
+###
+
+POST http://localhost:4004/auth/login
+Content-Type: application/json
+Content-Length: 63
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+###
+
+GET http://localhost:4004/api/patients
+Authorization: Bearer aadddssdds
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+###
+
+GET http://localhost:4004/api/patients
+Authorization: Bearer aadddssdds
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+###
+
+GET http://localhost:4004/api/patients
+Authorization: Bearer aadddssdds
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T151731.500.json
+
+###
+
+GET http://localhost:4004/api/patients
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0dXNlckB0ZXN0LmNvbSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc1OTY5MDY3MSwiZXhwIjoxNzU5NzI2NjcxfQ.hAdDXNKquCGfbpstvfaYFnUQpTh3ltA2haPqMet50JU
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T151709.200.json
+
+###
+
+GET http://localhost:4004/api/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+###
+
+GET http://localhost:4004/api/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T151308.200.json
+
+###
+
+GET http://localhost:4004/api/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T150759.500.json
+
+###
+
+GET http://localhost:4004/api/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T150713.500.json
+
+###
+
+GET http://localhost:4004/api/patients
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+<> 2025-10-05T150623.500.json
+
+###
+
+GET http://localhost:4004/auth/validate
+Authorization: BEARER hddyrdydrddy
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+###
+
+GET http://localhost:4004/auth/validate
+Authorization: BEARER
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+###
+
+GET http://localhost:4004/auth/validate
+Authorization: BEARER eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0dXNlckB0ZXN0LmNvbSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc1OTY5MDY3MSwiZXhwIjoxNzU5NzI2NjcxfQ.hAdDXNKquCGfbpstvfaYFnUQpTh3ltA2haPqMet50JU
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+###
+
+GET http://localhost:4004/auth/login
+Authorization: BEARER eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0dXNlckB0ZXN0LmNvbSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc1OTY5MDY3MSwiZXhwIjoxNzU5NzI2NjcxfQ.hAdDXNKquCGfbpstvfaYFnUQpTh3ltA2haPqMet50JU
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=CD596C997A2E55E6CADCE20A88BFA42C
+
+###
+
+GET http://localhost:4004/auth/login
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=321986B03B4FEE4ECD82043E51FAE958
+
+###
+
+POST http://localhost:4004/auth/login
+Content-Type: application/json
+Content-Length: 63
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=321986B03B4FEE4ECD82043E51FAE958
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+<> 2025-10-05T145751.200.json
+
+###
+
+POST http://localhost:4004/auth/login
+Content-Type: application/json
+Content-Length: 63
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=321986B03B4FEE4ECD82043E51FAE958
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+<> 2025-10-05T145513.500.json
+
+###
+
+POST http://localhost:4004/login
+Content-Type: application/json
+Content-Length: 63
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=321986B03B4FEE4ECD82043E51FAE958
+
+{
+  "email": "testuser@test.com",
+  "password": "password123"
+}
+
+<> 2025-10-05T145431.404.json
+
+###
+
+GET http://localhost:4786/validate
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0dXNlckB0ZXN0LmNvbSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc1OTY5MDQxMCwiZXhwIjoxNzU5NzI2NDEwfQ.k8rj8l9A_uuI45u8Hpco5DKQ1hAw8yPvkbeHHdlek-Y
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.2
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+Cookie: JSESSIONID=321986B03B4FEE4ECD82043E51FAE958
+
+###
+

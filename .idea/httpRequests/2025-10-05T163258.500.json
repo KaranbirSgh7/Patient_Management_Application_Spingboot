@@ -1,0 +1,7 @@
+{
+  "timestamp": "2025-10-05T20:32:58.036+00:00",
+  "path": "/api-docs/auth",
+  "status": 500,
+  "error": "Internal Server Error",
+  "requestId": "fa9db50c-10"
+}
